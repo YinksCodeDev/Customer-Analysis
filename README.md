@@ -32,6 +32,7 @@ Analysis Areas
 • Customer Spending by Region
 
 Dashboard Preview
+![YinksCode Customer Analysis Dashboard](customer-dashboard.png)
 
 Dataset
 
