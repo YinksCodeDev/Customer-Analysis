@@ -34,6 +34,7 @@ Analysis Areas
 Dashboard Preview
 ![YinksCode Customer Analysis Dashboard](customer-dashboard.png)
 
+
 Dataset
 
 This project uses a simulated dataset of 200 customer records for learning and portfolio demonstration purposes.
